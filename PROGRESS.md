@@ -27,6 +27,13 @@ Read `PROJECT.yaml` for the single authoritative checkpoint, and `WORK.yaml` for
 
 ## Timeline
 
+### 2026-11-19 — Playback, pose editing and render inspection
+
+- V2 model tools select and scrub embedded clips, set playback speed and repetition, and apply reversible local transforms and tints to selected parts. Pose JSON round-trips part overrides against the matching asset.
+- Added material-ID and wireframe looks, adjustable lighting, outline and vignette effects, colour suggestions, PNG capture, and optional simultaneous yaw and pitch pads.
+- Chromium checked skinned animation scrubbing and bone posing, undo/redo, pose export/import, PNG capture and touch selection of the radial menu followed by simultaneous pad input. Physical iPhone and full project export remain open.
+- Work IDs `m1-importer`, `m2-looks`, `mobile-precision`, and `m5-projects`.
+
 ### 2026-11-18 — Model colours and icon-maker runes
 
 - Studio installations can set the same-origin `icon-runes` meta setting to load the icon maker’s rune catalogue. The private deployment uses 18 source glyphs. The editor projects them onto the stone surface and saves rune, size and colours per library model in browser storage.

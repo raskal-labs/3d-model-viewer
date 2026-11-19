@@ -8,17 +8,17 @@ Serve the checkout with `python3 -m http.server 8765` and open `/v2/`. Open or d
 
 The public page opens the device file picker. For a private installation, serve your asset collections read-only with `python3 tools/serve-model-library.py /path/to/assets`. Reverse-proxy that service under a private, same-origin path such as `/model-library/` and set the `model-library` meta tag in the deployed V2 HTML to that path with a trailing slash. The library picker opens first and offers device files below the collection list. A collection symlink needs its name in `--collection-link`. The service indexes model files and serves the sidecars referenced by those models.
 
-Tap the precision reticle and tap a tool, or hold, slide to a sector, and release. Pan, Orbit, Roll and Zoom then accept touches directly.
+Tap the precision reticle and choose a tool, or hold, drag over an item and release. Dual pads put yaw on the left and pitch on the right. Use both at once for independent camera movement.
 
 
 | Group | Controls |
 | --- | --- |
-| Studio | Original materials, Clay, Unlit, Geometry normals, and three lighting rigs |
+| Studio | Original materials, Clay, Unlit, Geometry normals, Wireframe, Material IDs, lighting presets and manual light controls |
 | Resonance | Mineral sheen, chamber lighting, and independent bloom, light ribbons and sparks |
 | Banana Palm | Daylight, Initial cel shading with geometry contours, and PS1 vertex snap with ordered dithering |
 | Legacy looks | Pixel, Watercolour, Ink / Sketch and Monochrome for arbitrary models |
 
-The Resonance effects animate locally. Use **Animate effects** to pause them. Model animation uses the first available clip. The browser loads Three.js and the Draco decoder from the pinned jsDelivr release; local model and sidecar contents stay in the browser.
+The Resonance effects animate locally. Use **Animate effects** to pause them. Use **Looks & View → Model tools** to choose an embedded clip, scrub, set speed or loop mode, and pose bones or edit meshes. **Save pose JSON** saves the reversible part overrides for reloading on its matching model. **Light and render tools** controls exposure, light direction, bloom, outlines and vignette and saves the current canvas as PNG. **Colour suggestions** generates palettes for lights, the backdrop and selected meshes. The browser loads Three.js and the Draco decoder from the pinned jsDelivr release; local model and sidecar contents stay in the browser.
 
 The original lab at `/` contains the exact Porygon2 and Chief looks, full palette/filter tools and V1 comparison. The public Pages deployment serves `main:/`. V2 is reviewed on a separate branch.
 

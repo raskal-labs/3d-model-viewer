@@ -214,10 +214,13 @@ items:
     title: Add reversible object edits and durable project export/import
     parent: m5
     priority: P1
-    status: Proposed
+    status: In Progress
     acceptance: >-
       History/undo, transform overrides, explicit saved asset references,
       portable versioned project round-trip and independent image/model export.
+    evidence:
+      - tests/model-studio-advanced.mjs
+      - PROGRESS.md
 
   - id: atlas-enrollment
     kind: thread
