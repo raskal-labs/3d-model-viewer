@@ -10,11 +10,11 @@ projects:
       distinctive simplified Porygon2 and Chief rendering as an optional look.
     status: In Progress
     lifecycle: active
-    mesh_studio_handoff:
-      editor: https://mesh.rsk.al/
-      role: mobile geometry editing (GLB/OBJ/STL); Model Studio remains viewer and appearance tool
+    blockbench_handoff:
+      editor: https://blockbench.rsk.al/
+      role: mobile low-poly geometry editing (BBModel, OBJ import, glTF/GLB export); Model Studio remains viewer and appearance tool
       status: In Progress
-      pending: Gallery selected-asset exchange and save-back contract
+      pending: Gallery selected-asset conversion/exchange and revision save-back contract
     current: >-
       V1 is implemented and published from this repository at
       /3d-model-viewer/. It already has gesture-first navigation, optional
