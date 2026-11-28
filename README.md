@@ -83,6 +83,10 @@ If both XYZ and angles are present, angles/distance take precedence in setting t
 
 **Set default view** saves the current camera+target+FOV+roll to that model's versioned browser localStorage key; it is restored when returning to that character or reloading the page. **Clear saved default** removes that model's stored view. Saved browser presets do **not** change shared GitHub Pages defaults; send exported JSON to incorporate it into source control. When localStorage is unavailable, the preset lasts only until the tab closes.
 
+## Model editing handoff (28 November 2026)
+
+Model Studio remains the appearance and preview tool. For geometry edits use **Mesh Studio** at https://mesh.rsk.al/ (self-hosted upstream Mesh Editor on GameCube, protected by Authelia). It supports GLB/OBJ/STL browser workflows and is the forward-looking edit target, not a Blender/RDP launcher. The Banana Palm Bed Project has a verified `?model=bedroom` handoff containing its real divider and storage-lid animation. Generic Gallery asset-ID handoff and write-back are planned, not yet implemented; keep existing local upload and viewer capabilities until separately verified. Historical Blender source and build scripts are preserved for reproducibility, not promoted as the primary mobile editor.
+
 ## Models
 `Porygon2-upright.obj` is the prior upright mesh with flattened blue oval bill; `Porygon2.obj` is the original, and `edit_model.py` regenerates the upright OBJ. Eye placement, blue belly, and proportions are **unchanged by this camera-control PR**.
 

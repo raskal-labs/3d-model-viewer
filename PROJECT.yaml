@@ -10,6 +10,11 @@ projects:
       distinctive simplified Porygon2 and Chief rendering as an optional look.
     status: In Progress
     lifecycle: active
+    mesh_studio_handoff:
+      editor: https://mesh.rsk.al/
+      role: mobile geometry editing (GLB/OBJ/STL); Model Studio remains viewer and appearance tool
+      status: In Progress
+      pending: Gallery selected-asset exchange and save-back contract
     current: >-
       V1 is implemented and published from this repository at
       /3d-model-viewer/. It already has gesture-first navigation, optional
@@ -19,6 +24,8 @@ projects:
       original material rendering, optional studio, legacy, Resonance and
       Banana Palm looks, and model import and camera controls.
       GitHub Pages still serves main at the repository root.
+      Private V2/V3 previews have registry-backed model families, project
+      subfolders, nested assembly components and logical-name search.
     next_checkpoint: >-
       Review the V2 studio on iPhone Safari, including the file picker, gestures,
       importer fidelity and shader performance. Complete the comparison and
