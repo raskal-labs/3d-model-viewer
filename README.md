@@ -1,5 +1,9 @@
 # 3D Model Viewer
 
+## Current product direction (2026-11-30)
+
+[Model Studio redesign plan](MODEL_STUDIO_PLAN.md): independent lightweight viewer, on-demand visual playground and physical calibration; Gallery owns shared browsing and Blockbench owns authoring. This is a documented design, not an implemented release. Historical V1/V2 notes below remain for reference; main also includes the model-free V3 shell.
+
 > **Asset privacy:** This is a code-only public repository. GameCube hosts the private model library, and the public root redirects to V2, which supports local file import. See [PRIVATE_ASSET_POLICY.md](./PRIVATE_ASSET_POLICY.md). Legacy V1 notes below describe a discontinued deployment; bundled model paths are no longer present.\n\n
 ## Model Studio (V2)
 
