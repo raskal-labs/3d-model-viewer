@@ -45,3 +45,9 @@ V2 includes a perspective/orthographic projection toggle with Front, Back, Left,
 - Central Atlas child entity identity and dashboard source-registration mechanism (`atlas-enrollment`).
 
 Changes to accepted decisions must include a new dated entry and clearly identify superseded constraints.
+
+## Accepted — 2026-11-30: independent viewer, visual playground and calibration
+
+Gallery is the shared library/browse authority; Model Studio is the lightweight viewer and optional appearance playground; Blockbench is the model-authoring workshop. Remove duplicate Model Studio browsing only after the shared picker/handoff is verified. Retain local loading and standalone/embedded operation. Advanced tools are explicitly activated and dynamically loaded, not merely visually hidden. Include renderers, effects, lighting, skyboxes, colours and texture import/overrides; keep UV authoring, painting and topology editing outside scope. Whole-model XYZ transforms, physical ruler/scale and floor/pivot alignment are the deliberate editing exception; source is immutable until explicit compatible export/new revision. See [MODEL_STUDIO_PLAN.md](MODEL_STUDIO_PLAN.md) for scope, proposed sequence and feasibility questions.
+
+Supersedes the earlier independent library UI and generic object-editing direction where conflicting; retain historical implementation evidence, useful looks and gestures. Do not retire legacy pose controls or routes before audit and review. Advanced renderer implementation and Gallery revision save-back remain Proposed, not established capabilities.
