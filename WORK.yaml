@@ -264,3 +264,63 @@ items:
     details: >-
       Compare Onshape-style non-occluding touch selection against ordinary
       raycast tap; preserve present gesture navigation and test accessibility.
+
+  # Current direction: see MODEL_STUDIO_PLAN.md. Earlier V1/V2 work retains historical acceptance and is subject to audit; no implementation status inferred.
+  - id: studio-modular
+    kind: milestone
+    title: Modular Model Studio — viewer, playground and calibration
+    status: Proposed
+    acceptance: >-
+      Independent viewer with manually loaded tools, Gallery-only shared browsing,
+      non-destructive appearance experimentation and precise whole-model calibration;
+      staged verification and explicit cutover per MODEL_STUDIO_PLAN.md.
+    evidence:
+      - MODEL_STUDIO_PLAN.md
+  - id: studio-modular-audit
+    kind: task
+    title: Audit actual viewer, renderer and integration baseline
+    parent: studio-modular
+    priority: P0
+    status: Proposed
+    acceptance: >-
+      Inventory V2/V3 and deployed differences, existing looks, pose tools, loader, dependency graph, Gallery/Blockbench capabilities; measure startup, idle costs, fidelity and mobile behavior; map legacy work without claiming completion.
+  - id: studio-viewer-core
+    kind: task
+    title: Extract independently loadable viewer core
+    parent: studio-modular
+    priority: P0
+    status: Proposed
+    acceptance: >-
+      Standalone and embedded viewer opens local assets without Gallery; public starts empty; no optional code/assets/init before explicit activation; measure first frame and idle, preserve gestures and importer fidelity, no reload when opening modules, recover from module errors.
+  - id: studio-gallery-boundary
+    kind: task
+    title: Replace duplicated catalogue with shared Gallery picker
+    parent: studio-modular
+    priority: P0
+    status: Proposed
+    acceptance: >-
+      Authorized model/revision and sidecar handoff, embed, type-filtered resource picker and local fallback verified before removing duplicate browse UI; preserve other gateway consumers.
+  - id: studio-calibration
+    kind: task
+    title: Add whole-model three-axis physical calibration
+    parent: studio-modular
+    priority: P1
+    status: Proposed
+    acceptance: >-
+      Independent camera/model control; XYZ rotation/translation/scale, unit ruler, pivot, floor/centre, known-distance calibration and undo; verify bounds, ground contact and export/reimport without source mutation.
+  - id: studio-playground
+    kind: task
+    title: Extract on-demand visual playground modules
+    parent: studio-modular
+    priority: P1
+    status: Proposed
+    acceptance: >-
+      Existing looks/effects retained where useful; optional renderer, colours/materials, texture import and transforms, lighting, skyboxes, inspection and capture; original reset, disposal and mobile performance tested; advanced renderers gated by feasibility.
+  - id: studio-presets-release
+    kind: task
+    title: Portable presets, exports and release acceptance
+    parent: studio-modular
+    priority: P1
+    status: Proposed
+    acceptance: >-
+      Scene/preset round trip, capture vs model export, explicit supported revision registration only after Gallery dependency; privacy, rollback, cross-browser and physical iPhone acceptance before cutover.
