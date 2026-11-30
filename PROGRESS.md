@@ -3,7 +3,7 @@
 **Role:** dated evidence and retrospective interpretation, not another active status ledger.
 **Current state and next checkpoint:** [PROJECT.yaml](./PROJECT.yaml).
 **Task status/acceptance:** [WORK.yaml](./WORK.yaml).
-**Last reviewed:** 2026-11-18. See the dated entry for the V2 review branch.
+**Last documentation review:** 2026-11-30. Historical runtime evidence below is unchanged.
 
 ## Project Continuity Snapshot
 
@@ -26,6 +26,12 @@
 Read `PROJECT.yaml` for the single authoritative checkpoint, and `WORK.yaml` for IDs `m0-screenshot-baseline`, `m0-pages`, `m0-fixtures`, `m1-importer`, `ux-a`, `ux-b`, `ux-c` and `ux-review`. The work records describe what remains for acceptance.
 
 ## Timeline
+
+### 2026-11-30 — Modular viewer and playground direction recorded
+
+- User agreed Gallery-only shared browsing, independent lightweight viewer, manually loaded advanced modules, visual effects/renderers/lighting/skyboxes/colours/texture import, and precise whole-model calibration. See MODEL_STUDIO_PLAN.md and DECISIONS.md.
+- Repository history shows public V3 model-free shell at c67ab0c. Documentation reconciled; no runtime audit, tests, implementation or deployment performed in this work. Next checkpoint: studio-modular-audit. Older milestone evidence is retained pending reconciliation.
+
 
 ### 2026-11-19 — Stone motion and local effects
 
