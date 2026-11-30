@@ -291,7 +291,7 @@ items:
     priority: P0
     status: Proposed
     acceptance: >-
-      Standalone and embedded viewer opens local assets without Gallery; public starts empty; no optional code/assets/init before explicit activation; measure first frame and idle, preserve gestures and importer fidelity, no reload when opening modules, recover from module errors.
+      Standalone and embedded viewer opens local assets without Gallery; public starts empty; no optional code/assets/init before explicit activation; measure first frame and idle, preserve gestures and importer fidelity, no reload when opening modules, recover from module errors. A minimal independent host exercises the importable component API, caller-supplied assets, independent instances and mount/unmount disposal without the full app shell; no mandatory separate service or repo.
   - id: studio-gallery-boundary
     kind: task
     title: Replace duplicated catalogue with shared Gallery picker
