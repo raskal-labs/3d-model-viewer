@@ -4,6 +4,8 @@ This repository is the authoritative **implementation and local Atlas source** f
 
 ## Required reading before implementation
 
+**Current priority:** [MODEL_STUDIO_PLAN.md](MODEL_STUDIO_PLAN.md) and work IDs `studio-modular-*` / `studio-viewer-core` / `studio-gallery-boundary` / `studio-calibration` / `studio-playground` / `studio-presets-release`. Start with `studio-modular-audit`; legacy V1/V2 instructions below are historical where superseded. No deployment or feature retirement is authorized by the plan.
+
 1. [PROJECT.yaml](./PROJECT.yaml) — canonical purpose, current state, issues and next checkpoint.
 2. [WORK.yaml](./WORK.yaml) — canonical milestone/task/thread statuses and acceptance; use stable work IDs in PRs.
 3. [CONTRACT.md](./CONTRACT.md), [ARCHITECTURE.md](./ARCHITECTURE.md), [DECISIONS.md](./DECISIONS.md), [PROGRESS.md](./PROGRESS.md).
