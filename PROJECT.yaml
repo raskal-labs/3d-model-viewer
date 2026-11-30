@@ -5,25 +5,22 @@ projects:
     title: 3D Model Viewer / Mobile Model Studio
     parent: atlas.porygon
     purpose: >-
-      Build a general-purpose iPhone-first 3D model viewer, appearance studio
-      and model comparison tool, with small reversible edits, retaining the
-      distinctive simplified Porygon2 and Chief rendering as an optional look.
+      Build a fast, reusable mobile-first 3D viewer with manually loaded
+      visual playground and physical calibration tools. Gallery owns shared
+      browsing and asset management; Blockbench owns model authoring.
     status: In Progress
     lifecycle: active
     current: >-
-      V1 is implemented and published from this repository at
-      /3d-model-viewer/. It already has gesture-first navigation, optional
-      precision instruments, static OBJ/STL/self-contained GLB/glTF uploads,
-      custom palettes/effects, comparison and Playwright smoke tests.
-      The V2 review branch adds an isolated model studio under /v2/ with
-      original material rendering, optional studio, legacy, Resonance and
-      Banana Palm looks, animation and part editing, and camera controls.
-      Stone presets add levitation, colour motion and local effects to tagged models.
-      GitHub Pages still serves main at the repository root.
+      Main includes the public model-free V3 shell (c67ab0c), following V2
+      viewer, local import, gestures and appearance experiments. On 2026-11-30
+      the user agreed the modular viewer/playground direction in
+      MODEL_STUDIO_PLAN.md. The implementation and private deployed variant
+      have not been audited for that direction. Existing historical work
+      and acceptance evidence are retained.
     next_checkpoint: >-
-      Review the V2 studio on iPhone Safari, including the file picker, gestures,
-      importer fidelity and shader performance. Complete the comparison and
-      legacy preset parity work before deciding on a production cutover.
+      Audit current viewer variants, dependencies and Gallery/Blockbench
+      interfaces; record a startup, import-fidelity and mobile baseline
+      before extracting the independent viewer core (studio-modular-audit).
     issues:
       - id: atlas-projection
         kind: question
@@ -46,6 +43,8 @@ projects:
           the V2 importer is not yet tested.
         source: V2_RESOURCES.md
     evidence:
+      - MODEL_STUDIO_PLAN.md
+      - DECISIONS.md
       - README.md
       - RENDER_LAB.md
       - gesture-navigation.js
