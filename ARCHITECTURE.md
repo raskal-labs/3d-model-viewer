@@ -1,5 +1,7 @@
 # 3D Model Viewer — as-is code and proposed V2 boundaries
 
+**Current target (2026-11-30):** [MODEL_STUDIO_PLAN.md](MODEL_STUDIO_PLAN.md) is the accepted modular product direction. The current architecture below is a historical V1/V2 inventory, not a fresh V3 audit. Extract a shared viewer core; explicitly load optional playground/calibration modules; replace independent library browsing with Gallery after verified integration. See WORK.yaml for the audit and migration gates.
+
 **Observed implementation:** repository `raskal-labs/3d-model-viewer`, branch `main`, inspected 2026-11-07. **V2 boundaries are proposed**, not implemented. [CONTRACT.md](./CONTRACT.md) owns non-negotiable requirements and [V2_PLAN.md](./V2_PLAN.md) gives detailed phased design.
 
 ## Source inventory and what to reuse
