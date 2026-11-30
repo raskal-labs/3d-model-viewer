@@ -6,6 +6,8 @@
 
 ## 1. Product and authority boundary
 
+**Current direction (2026-11-30):** [MODEL_STUDIO_PLAN.md](MODEL_STUDIO_PLAN.md) supersedes conflicting V1/V2 product scope below. Gallery owns shared asset browsing, Model Studio owns the independent viewer, optional appearance experimentation and whole-model physical calibration, and Blockbench owns mesh/UV/texture authoring. Optional modules must be explicitly activated and dynamically loaded; base viewing and local import remain independent of Gallery. Original assets are immutable by default; explicit compatible exports are separate from source and scene presets. Preserve privacy, source fidelity and verification gates. Legacy version/route statements below are historical and must be reconciled by the audit before any cutover.
+
 A **general-purpose, mobile-first 3D model viewer, reference comparator and rendering studio**, with limited reversible object edits. Not a Blender replacement, full CAD app, mesh sculptor, rigging suite, or hosted model store.
 
 This repository is the authoritative source of the viewer implementation and project documentation. GitHub Pages deployments and old copies of files in `raskal-labs.github.io/porygon2/` are **delivery surfaces / historical references, not the development authority**. Don't duplicate live project/work records in those hosting paths.
