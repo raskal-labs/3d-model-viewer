@@ -250,3 +250,18 @@ items:
     details: >-
       Compare Onshape-style non-occluding touch selection against ordinary
       raycast tap; preserve present gesture navigation and test accessibility.
+
+  - id: library-composite-picker
+    kind: task
+    title: Browse project models by family and composite hierarchy
+    parent: m3
+    status: Verified
+    acceptance: >-
+      Private V2 and V3 at phone-sized Chromium viewport show a single project
+      collection, collapsed project folders, friendly family labels, nested
+      component entries, parent model search and component search. Real device
+      acceptance remains a separate checkpoint.
+    evidence:
+      - v2/model-library.js
+      - v2/studio.css
+      - PROGRESS.md

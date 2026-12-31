@@ -1,10 +1,12 @@
+import { installControlProfiles } from './studio-profiles.js?v=visibility-20261125';
+import { installVisibilityControls } from './studio-visibility.js?v=visibility-20261125';
 import * as THREE from 'three';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { createEffects } from './effects.js';
 import { createLookMaterial } from './looks.js';
 import { createCamera } from './camera.js';
 import { importModel, disposeModel } from './import-model.js';
-import { installModelPicker } from './model-library.js';
+import { installModelPicker } from './model-library.js?v=visibility-20261125';
 import { configureEffectColours, createModelCustomization } from './customization.js';
 
 const $ = id => document.getElementById(id);
@@ -13,6 +15,8 @@ const viewport = $('viewport');
 const scene = new THREE.Scene();
 let dirty = true;
 const invalidate = () => { dirty = true; };
+const setVisibilityAsset = installVisibilityControls(invalidate);
+const setControlProfile = installControlProfiles();
 const pivot = new THREE.Group();
 scene.add(pivot);
 
@@ -150,6 +154,8 @@ function selectAsset(asset) {
   asset.root.traverse(object => { if (object.isMesh) meshes++; });
   $('model-name').textContent = asset.name;
   $('model-info').textContent = `${meshes} ${meshes === 1 ? 'mesh' : 'meshes'}${animation ? ' · Animated' : ''}`;
+  setVisibilityAsset(asset);
+  setControlProfile(asset);
   canvas.dataset.ready = 'true';
   camera.setBounds(framed);
   if (!customizeModel(asset)) applyLook();

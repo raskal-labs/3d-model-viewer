@@ -45,3 +45,18 @@ V2 includes a perspective/orthographic projection toggle with Front, Back, Left,
 - Central Atlas child entity identity and dashboard source-registration mechanism (`atlas-enrollment`).
 
 Changes to accepted decisions must include a new dated entry and clearly identify superseded constraints.
+
+### 2026-11-25 — Subject versus project collection and model families
+Accepted: Pokémon is the reference subject library; P2 is the owning project library, with custom models as a category. Keep physical project storage independent of logical classification. The model picker groups loadable representations using persistent family IDs, distinguishes variants/formats from revisions, and only labels a branch head when provided by registry evidence. No automatic ancestry inference or source edits.
+
+### 2026-11-25 — Collection drill-down and composite component presentation
+Keep a single Banana Palm collection with three collapsed sections: apartment scene, imported objects, custom models. Show registry family labels rather than raw filenames as primary titles. Registry parent_model_id links place components under their owning assembly, with explicit opening of the complete assembly and searchable component IDs. No physical relocation or inferred family reassignment. Preserve existing version/variant grouping.
+
+### 2026-11-25 — Object-first apartment browsing
+Supersedes the three-folder Banana Palm arrangement. Two project folders, Objects and Apartment, with original/source, Initial and PS1 edition labels and source-specific provenance. A registry-provided browse-family key can link a replacement with the original placed-object role without merging their immutable source model identities. Identical bytes within the same source model family can collapse to a preferred representation with archived copies still accessible. Distinct geometry is never deduplicated on names or assumed equivalence. Source links distinguish material actually used from candidates not used.
+
+### 2026-11-25 — Visibility and control profiles
+One model per current structural revision; cutaway is a view state, not a separate current asset. Tagged studioVisibilityGroup and studioCutawayCap node metadata provide semantic visibility controls, with a named top-level group fallback for other multipart imports. Visibility is intended for inspection; not saved as a pose or source geometry. Prior shell representations are historical. Architecture profile hides decorative effects and part editing by default, clears active decorative effects on load, and exposes visibility; stone profile offers Resonance effects; character/general offer ordinary effects and applicable editing. Explicit Show all controls restores the hidden advanced groups without bypassing existing animation/asset capability checks. Collection-based defaults are provisional; per-asset control_profile metadata can override them. No transform-system redesign or repair claimed.
+
+### 2026-11-25 — Viewer-first controls
+Hide pose and part-transform editing across all profiles by default; retain optional Show all controls access, with animation playback independently available on animated models. Close touch editing when returning to normal mode. Blender is the preferred geometry-editing workflow. Three view-only apartment derivatives excluded from published library; genuine structural revisions retained. Source cutaway files remain for reproducibility.

@@ -1,0 +1,43 @@
+{
+  "schema_version": 3,
+  "contract": "ATLAS-CODEX-01",
+  "runtime": "codex",
+  "provider": "openai",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "high",
+  "authority": "James approved the recommended execution sequence and model allocations on 2026-12-15; Debug supervises. Bounded isolated development only; no production deployment or publication.",
+  "budget": "One bounded 3600-second run per order after supervisor dependency and workspace acceptance. No automatic retry, fallback or extra agents.",
+  "constraints": [
+    "Workspace-write only; named read-only inputs, no secrets, live service changes or external publication. Preserve original assets, unrelated work and access scope. Reuse existing implementation; consolidate tests and report actual evidence.",
+    "Requested provider/model are launcher settings, not actual attestation. Record unknown/null for unobserved runtime; no substitutions.",
+    "Supervisor checks dependency receipts and actual branch/base before launch. If baseline changes after review, reissue order with new base; do not run against unreviewed dirty changes.",
+    "Do not dispatch until the candidate-review baseline reconciliation gates are accepted; preserve production-only functionality and reissue the work order against the reviewed checkpoint."
+  ],
+  "excluded": [
+    "No production deployment, source deletion, automatic commit/push/merge, privilege changes, credential access, additional agents or policy bypass. Supervisor owns integration, independent acceptance and actual device verification."
+  ],
+  "work_id": "MODEL-STUDIO-GALLERY-01",
+  "repository": "/lab/model-studio-asset-integration-20261215",
+  "branch": "work/gallery-integration-20261215",
+  "base": "e8b4ff18961ac1c86857411c421ebdb92545da46",
+  "inputs": [
+    "/lab/gallery/docs/asset-intelligence-standard.md",
+    "/lab/gallery/docs/work/20261215-gallery-reconciliation.md",
+    "/lab/devtools/docs/work/contracts/drafts/DEVKIT-CONSOLIDATION-01.md",
+    "/lab/3d-model-viewer/WORK.yaml",
+    "/lab/3d-model-viewer/README.md",
+    "/lab/atlas/repo/docs/contracts/CODEX-01.md",
+    "/lab/asset-candidate-review-20261215/review.md"
+  ],
+  "scope": [
+    "Review existing dirty v2/model-studio changes with owner and reconcile approved work before implementation; preserve unrelated checkout. Reuse current viewer and render profiles. Integrate accepted Gallery picker exact revision, sidecars, metadata, provenance/relationship/permalink links, source-fidelity default and local import.",
+    "Standardise actual versus normalized scale, model-space axes/camera presets, transparency, material/texture, animation/inspection and side-by-side comparisons; use Commons equipment and object fixtures and preserve existing modes. Align common DevKit interface conventions without moving renderer into Gallery.",
+    "Retain supported Blockbench handoff and explicit save-back as future or accepted protocol capability only, no silent overwrites. Compare old/new viewer on identical assets, phone viewport and Chromium/WebKit as available; no physical device claims without evidence."
+  ],
+  "acceptance_criteria": [
+    "Accepted Gallery/DevKit protocol compatibility, exact asset bytes and sidecars, existing viewer and local imports preserved.",
+    "Representative model comparisons demonstrate units/orientation, source materials, stable camera, valid metadata and explicit unsupported states.",
+    "One consolidated regression suite and integration handoff; no dirty worktree overwrite or production deployment."
+  ],
+  "checkpoint": "Model Studio exact Gallery asset integration and standardised viewer candidate."
+}
